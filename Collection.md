@@ -9,6 +9,6 @@ The collection tag tells the filter where to start and where to stop reading. It
     </collection>
 
 Parameters:
-*delay
-*opCol
-*?
+* delay
+* opCol
+* ?
