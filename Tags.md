@@ -7,10 +7,10 @@ The filter knows that the text between \<t\> and \</t\> is to be printed as pure
 Each tag also has associated parameters(?) that can tweak the behaviour of the tag. For instance the \<t\> tag can have an associated colour to overwrite whatever the default is at that moment. These are all found at the appropriate page for each tag.
 
 Tags that are available to shape your dialogue are as follows:
-* collection 
-* dialogue
-* option
-* command
-* t
-* pause
-* wrap
+* [[collection|Collection]] 
+* [[dialogue|Dialogue]]
+* [[option|Option]]
+* [[command|Command]]
+* [[t|Text]]
+* [[pause|Pause]]
+* [[wrap|Wrap]]
