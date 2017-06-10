@@ -7,7 +7,7 @@ The dialogue tag wraps one "line" of dialogue. All code and text within this tag
       </option>
     </dialogue>
 
-Parameters:
+#### Parameters
 * [[name|Name]]
 * [[num|Num]]
 * [[col|col]]
