@@ -1,4 +1,5 @@
-The dialogue tag wraps one "line" of dialogue. All code and text within this tag in executed with the same [[trigger|Triggers]]. A dialogue tag could look like this:
+The dialogue tag wraps one "line" of dialogue. All code and text within this tag in executed with the same [[trigger|Triggers]].
+#### Example
 
     <dialogue>
       <t>Some text</t>
