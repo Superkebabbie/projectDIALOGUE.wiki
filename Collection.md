@@ -1,4 +1,5 @@
-The collection tag tells the filter where to start and where to stop reading. It should always be the "largest" tag in your file. The collection tag is used as follows:
+The collection tag tells the filter where to start and where to stop reading. It should always be the "largest" tag in your file.
+#### Example
 
     <collection>
       <dialogue>
