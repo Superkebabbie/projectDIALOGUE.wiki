@@ -16,7 +16,7 @@ The wrapper tag allows you to define a certain style/colour for a certain area. 
             </wrap>
 
 #### Parameters
-* [[delay|Delay]] ???
+* [[delay|Delay]]
 * [[opStyle|Option Style]]
 * [[style|Style]]
 * [[col|col]]
