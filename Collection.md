@@ -8,7 +8,7 @@ The collection tag tells the filter where to start and where to stop reading. It
       </dialogue>
     </collection>
 
-Parameters:
+#### Parameters
 * [[delay|Delay]]
 * [[opCol|Option Colour]]
 * ?
