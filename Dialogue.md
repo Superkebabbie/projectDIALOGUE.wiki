@@ -12,3 +12,4 @@ The dialogue tag wraps one "line" of dialogue. All code and text within this tag
 * [[name|Name]]
 * [[num|Num]]
 * [[col|col]]
+* [[delay|Delay]]
