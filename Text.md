@@ -4,7 +4,7 @@
 
 ## Description
 
-The Text tag, which is written as \<t\> for brevity's sake, is the foundation of the dialogue system. It contains the strings of text that will the dialogue consists of, and besides the [[`option`|Option]] element is the only element that produces text printed to the screen in-game.
+The Text tag, which is written as \<t\> for brevity's sake, is the foundation of the dialogue system. It contains the strings of text that will the dialogue consists of, and besides the [`option`](Option) element is the only element that produces text printed to the screen in-game.
 
 ## Accepted attributes
 * delay
