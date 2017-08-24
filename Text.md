@@ -18,7 +18,7 @@ Also see the [`concat`](Concat) element for an alternative way of formatting par
 * [`delay`](Delay)
 * [`col`](Colour)
 * [`style`](Style)
-* [`opcol`](Option Colour)
+* [`opcol`]('Option Colour')
 * [`opstyle`](Option Style)
 * [`name`](Name)
 * [`namecol`](Name Colour)
