@@ -19,10 +19,10 @@ Also see the [`concat`](Concat) element for an alternative way of formatting par
 * [`col`](Colour)
 * [`style`](Style)
 * [`opcol`](Option-Colour)
-* [`opstyle`](Option Style)
+* [`opstyle`](Option-Style)
 * [`name`](Name)
-* [`namecol`](Name Colour)
-* [`namestyle`](Name Style)
+* [`namecol`](Name-Colour)
+* [`namestyle`](Name-Style)
 
 ## Accepted children
 * None
