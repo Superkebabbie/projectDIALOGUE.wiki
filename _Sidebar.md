@@ -13,5 +13,5 @@
 - [Wrap](Wrap)
 #### Other
 - [Home](Home)
-- [The Basics](The Basics)
+- [The Basics](The-Basics)
 - [Errors](Errors)
