@@ -1,7 +1,14 @@
 #### Attributes
 - [Delay](Delay)
+- [Number](Number)
+- [Name](Name)
+- [Colour](Colour)
+- [Style](Syle)
 - [Option Colour](Option-Colour)
 - [Option Style](Option-Style)
+- [Name Colour](Name-Colour)
+- [Name Style](Name-Style)
+- [Separator](Separator)
 #### Elements
 - [Collection](Collection)
 - [Command](Command)
