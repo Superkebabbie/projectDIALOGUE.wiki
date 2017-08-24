@@ -4,14 +4,14 @@
 
 ## Description
 
-The Text tag, which is written as \<t\> for brevity's sake, prints text to the minecraft chat. The text can be formatted using its parameters or it will take the default at its location. See also the [[wrap|Wrap]] tag.
+The Text tag, which is written as \<t\> for brevity's sake, is the foundation of the dialogue system. It contains the strings of text that will the dialogue consists of, and besides the [`option`|Option] element is the only element that produces text printed to the screen in-game.
 
 ## Accepted attributes
 * delay
-* opcol
-* opstyle
 * col
 * style
+* opcol
+* opstyle
 * name
 * namecol
 * namestyle
