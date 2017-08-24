@@ -4,7 +4,7 @@
 
 ## Description
 
-The text element, which is written as `\<t\>` for brevity's sake, is the foundation of the dialogue system. It contains the strings of text that the will dialogue consists of, and besides the [`option`](Option) element is the only element that produces text printed to the screen in-game. Dialogues could consist out of only text elements to create a simple monologue.
+The text element, which is written as `<t>` for brevity's sake, is the foundation of the dialogue system. It contains the strings of text that the will dialogue consists of, and besides the [`option`](Option) element is the only element that produces text printed to the screen in-game. Dialogues could consist out of only text elements to create a simple monologue.
 
 The [`delay`](Delay) is the amount of time in between each line of text. If you have a lot of lines with the same formatting in succession, the text element allows for a little trick to make writing all these lines easier. Lines separated by a new line (enter) will be interpreted as separate texts, and as such will be printed separately in periods separated by the delay. If you have a real large number of lines, you might want to enter paragraph. To support that, an empty line is ignored when generating command blocks, meaning you can use the space in your XML file but not have it show up in-game. See below for an example.
 
@@ -18,7 +18,7 @@ Also see the [`concat`](Concat) element for an alternative way of formatting par
 * [`delay`](Delay)
 * [`col`](Colour)
 * [`style`](Style)
-* [`opcol`]('Option Colour')
+* [`opcol`](Option-Colour)
 * [`opstyle`](Option Style)
 * [`name`](Name)
 * [`namecol`](Name Colour)
