@@ -1,15 +1,40 @@
-The dialogue tag wraps one "line" of dialogue. All code and text within this tag in executed with the same [[trigger|Triggers]].
-#### Example
+| Tag |
+| --- |
+| `dialogue` |
 
-    <dialogue>
-      <t>Some text</t>
-      <option t="This is an option">
-        <t>Some more text</t>
-      </option>
+## Description
+The dialogue element defines a single dialogue sequence. The dialogue element is the core of the system, containing the things to be said, options to be clicked by a player, commands to be run, etc. etc.
+
+In general a dialogue can be seen as a sequence of actions that are executed one after another. A pause, of which the duration is defined by [delay](Delay), occurs between each action. At some points, you may like the player to make some form of choice. At this point they get a series of [options](Options). Clicking one of these will result in a certain reply from the speaker. This reply may give more options, resulting in what is known as the _dialogue tree_.
+
+## Accepted attributes
+* [`delay`](Delay)
+* [`num`](Number)
+* [`col`](Colour)
+* [`style`](Style)
+* [`opcol`](Option-Colour)
+* [`opstyle`](Option-Style)
+* [`name`](Name)
+* [`namecol`](Name-Colour)
+* [`namestyle`](Name-Style)
+
+## Accepted children
+* [`t`](Text)
+* [`option`](Option)
+* [`command`](Command)
+* [`wrap`](Wrap)
+* [`pause`](Pause)
+* [`instant`](Instant)
+* [`concat`](Concatenate)
+
+## Example
+    <dialogue name="Willem" namecol="green">
+        <t>I am Willem!</t>
+        <option t="Slap him">
+            <t>Ouchie!</t>
+        </option>
+        <option t="Walk away">
+            <t>Hey come back!</t>
+        </option>
+        <t>Well, back to being alone...</t>
     </dialogue>
-
-#### Parameters
-* [[name|Name]]
-* [[num|Num]]
-* [[col|col]]
-* [[delay|Delay]]
