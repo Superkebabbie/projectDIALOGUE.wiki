@@ -1,4 +1,6 @@
-| Tag | `<t>` |
+| Tag |
+| --- |
+| `<t>` |
 
 ## Description
 
