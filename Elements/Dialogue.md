@@ -28,7 +28,7 @@ In general a dialogue can be seen as a sequence of actions that are executed one
 * [`concat`](Concatenate)
 
 ## Example
-    <dialogue name="Willem" namecol="green">
+    <dialogue name="Willem" namecol="green" opcol="red,blue">
         <t>I am Willem!</t>
         <option t="Slap him">
             <t>Ouchie!</t>

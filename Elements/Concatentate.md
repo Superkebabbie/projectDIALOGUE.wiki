@@ -1,20 +1,17 @@
 | Tag |
 | --- |
-| `` |
+| `concat` |
 
 ## Description
+If you have a line that consists of parts that have their own formatting colours and/or style, the `concat` element allows you to define those parts of text separately using [text](Text) elements and then puts them together in a single line. This is an alternative to using Minecraft's formatting codes, as explained [here](Text).
 
+The concatentate element has a unique attribute: [`sep`](Separator). This defines a string of text that is applied between each concatenated text. You can use this to e.g. insert spaces between the elements automatically. The separator adopts the colour and style properties of the concatenate element.
 
-Note that text elements under the concatenate element no longer support the [`delay`](Delay) attribute.
-
+Note that text elements under the concatenate element no longer support the [`delay`](Delay), [`name`](Name), [`namecol`](Name-Colour) and [`namestyle`](Name-Style) attributes.
 
 ## Accepted attributes
-* [`delay`](Delay)
-* [`num`](Number)
 * [`col`](Colour)
 * [`style`](Style)
-* [`opcol`](Option-Colour)
-* [`opstyle`](Option-Style)
 * [`name`](Name)
 * [`namecol`](Name-Colour)
 * [`namestyle`](Name-Style)
@@ -22,13 +19,14 @@ Note that text elements under the concatenate element no longer support the [`de
 
 ## Accepted children
 * [`t`](Text)
-* [`dialogue`](Dialogue)
-* [`option`](Option)
-* [`command`](Command)
-* [`wrap`](Wrap)
-* [`pause`](Pause)
-* [`instant`](Instant)
-* [`concat`](Concatenate)
 
 ## Example
-    
+    <concat sep=" ">
+        <t col="red">In</t>
+        <t col="gold">all</t>
+        <t col="yellow">the</t>
+        <t col="green">colours</t>
+        <t col="blue">of</t>
+        <t col="dark_blue">the</t>
+        <t col="light_purple">rainbow!</t>
+    </concat>

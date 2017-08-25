@@ -1,23 +1,39 @@
-The wrapper tag allows you to define a certain style/colour for a certain area. The tag does not change anything to the structure of your dialogue but only gives you customizability options without having to call on a specific tag to do so. It takes any(?) parameter and applies it in the current context.
+| Tag |
+| --- |
+| `wrap` |
 
-#### Example 
-            <t>I still use delay = 20!</t>
-            <wrap opStyle="ln,om"> <!-- Option Colours default to the textColour, using col will also use default -->
-            <option t="I am the first option!">
-                <t style="l">I am text!</t>
-            </option>
-            <option t="I am the second option!">
-                <t>This text is only in the first wrap tag</t>
-                <wrap col="dark_green" style="oln">
-                <t>But this text is in both!</t>
-                </wrap>
-                <t>I am not in the second wrap tag!</t>
-            </option>
-            </wrap>
+## Description
+Project DIALOGUE is heavily based on downward scoping properties, meaning that if you define for example the text colour in an element in the tree that same colour will be used everywhere 'below' that element. 'Below' in this case means all the elements contained within and the elements contained within those, etc. etc. However, elements that are not below this original element will use the old text colour. This allows you to easiliy define a section of actions that all use certain properties.
 
-#### Parameters
-* [[delay|Delay]]
-* [[opStyle|Option Style]]
-* [[style|Style]]
-* [[col|col]]
-*
+Most often, you can set properties such as colours and styles within any overarching element, but sometimes you do not have such an overarching element. That is when the `wrap` element can be used.
+
+The wrap element does nothing but take most attributes and set those attributes, to be used then by the underlying elements.
+
+## Accepted attributes
+* [`delay`](Delay)
+* [`col`](Colour)
+* [`style`](Style)
+* [`opcol`](Option-Colour)
+* [`opstyle`](Option-Style)
+* [`name`](Name)
+* [`namecol`](Name-Colour)
+* [`namestyle`](Name-Style)
+
+## Accepted children
+* [`t`](Text)
+* [`option`](Option)
+* [`command`](Command)
+* [`wrap`](Wrap)
+* [`pause`](Pause)
+* [`instant`](Instant)
+* [`concat`](Concatenate)
+
+## Example
+    <dialogue>
+        <t>I am in default white!</t>
+        <wrap col="green">
+            <t>I am green!</t>
+            <t style="l">I am green and bold!</t>
+            <t col="red>I am red!</t>
+        </wrap>
+    </dialogue>
