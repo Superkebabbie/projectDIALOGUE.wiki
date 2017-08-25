@@ -1,12 +1,32 @@
-The delay [[parameter|Parameters]] should be a positive(?) integer which represents the number of in game [ticks](http://minecraft.gamepedia.com/Tick) between two different actions of the dialogue. An action can entail such things as printing a line of text, executing a command or prompting an option. 
+| Attribute |
+| --- |
+| `delay` |
 
+## Description
+The delay attribute defines the time between the current action and the next one. This amount of time is applied between each [line of text](Text) and [command](Command).
+
+The delay should be defined as a positive and whole number of in-game ticks. 20 ticks equal a second.
+
+Use the delay to give your speaker a nice tempo. Depending on the length of your average line, make sure to not make it too fast nor too slow.
+
+Defaults to 40 ticks.
+
+## Accepted in
+* [`collection`](Collection)
+* [`dialogue`](Dialogue)
+* [`option`](Option)
+* [`t`](Text)
+* [`command`](Command)
+* [`wrap`](Wrap)
+
+## Example
     <dialogue delay="20">
-      <t>I use delay 20</t>
-      <wrap delay="24">
-      <t>Now the delay is updated</t>
-      <commmand>/say The delay is now 24 ticks</command>
-      <wrap>
-      <t>Now the delay is 20 again</t>
+        <t>I use delay 20, which equals a second.</t>
+        <wrap delay="40">
+            <t>Now the delay is updated to 2 seconds.</t>
+            <t>This line takes another 2 seconds.</t>
+        <wrap>
+        <t>Now the delay is 1 second again.</t>
     </dialogue>
 
 

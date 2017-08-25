@@ -1,0 +1,20 @@
+| Attribute |
+| --- |
+| `` |
+
+## Description
+
+
+
+## Accepted in
+* [`collection`](Collection)
+* [`dialogue`](Dialogue)
+* [`option`](Option)
+* [`t`](Text)
+* [`command`](Command)
+* [`wrap`](Wrap)
+* [`instant`](Instant)
+* [`concat`](Concatenate)
+
+## Example
+    
