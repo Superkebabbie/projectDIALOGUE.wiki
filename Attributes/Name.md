@@ -17,9 +17,9 @@ If you do not want the name to show before lines of text, simply set the name at
 * [`concat`](Concatenate)
 
 ## Example
-    <dialogue name="Anonymous Micheal" namecol="gray" namestyle"o">
+    <dialogue name="Anonymous Michael" namecol="gray" namestyle"o">
         <t>My name is gray and italic.</t>
         <t>It will print before each of these lines, so you don't have to keep typing it!</t>
-        <t name="Definitely not Micheal">My name is different now.</t>
+        <t name="Definitely not Michael">My name is different now.</t>
         <t name="">And now my name is gone!</t>
     </dialogue>
