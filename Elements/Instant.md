@@ -6,7 +6,6 @@
 The `instant` element contains a sequence of actions that you all want to happen at the same time. This is equivalent to using `delay="0"`, but in some cases is nicer to use to keep your XML file readable.
 
 ## Accepted attributes
-* [`delay`](Delay)
 * [`col`](Colour)
 * [`style`](Style)
 * [`opcol`](Option-Colour)

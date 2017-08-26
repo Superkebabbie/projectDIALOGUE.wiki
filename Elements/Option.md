@@ -18,7 +18,7 @@ Any actions that follow a series of options will occur after any of the options 
 As mentioned before, options draw their colour and style from `opcol` and `opstyle` attributes. However, if you want to override the colour or style for that one option specifically (so no downward scoping), you can use an exclamation point (`!`) at the start of the attribute. Then the attribute will only apply to that option. See below for an example.
 
 ## Accepted attributes
-* `t` (Required!)
+* `t` (Required, see above)
 * [`delay`](Delay)
 * [`col`](Colour)
 * [`style`](Style)
@@ -39,8 +39,7 @@ As mentioned before, options draw their colour and style from `opcol` and `opsty
 
 ## Example
     <dialogue opcol="red,gold,blue">	
-		<t>I am a test.</t>
-		<t>I am a second line of text.</t>
+		<t>I am a text, leading up to some options.</t>
         <option t="I am the first option">
             <t>I am the reply to the first option!</t>
         </option>
