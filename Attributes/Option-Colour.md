@@ -11,7 +11,7 @@ Take for example a series of four options. We define the colours as follows: `op
 
 If we would define the colours as `opcols="red,blue"` the first option would be red, the second blue, the third red again and the fourth blue again. This technique assures that there will always be a colour defined for whatever number of options you use. If you want all options to have the same colour, just use one value!
 
-Note that if you prefer a more direct way of colouring options, you can use an exclamation mark (!) before a single colour within an [option](Option) element to override that element's colour.
+Note that if you prefer a more direct way of colouring options, you can use an exclamation mark (!) before a single colour within an [option](Option) element to override that element's colour. Any options used below this element will still use the old colour definition.
 
 ## Accepted in
 * [`collection`](Collection)

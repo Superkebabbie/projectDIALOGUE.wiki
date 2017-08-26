@@ -7,7 +7,7 @@ Similarly to [`style`](Style), the `opstyle` attribute defines the [style](Style
 
 As explained for the [option colour](Option-Colour), you define the properties of the options using a repeating list.
 
-Note that if you prefer a more direct way of colouring options, you can use an exclamation mark (!) before a single style line within an [option](Option) element to override that element's style.
+Note that if you prefer a more direct way of colouring options, you can use an exclamation mark (!) before a single style line within an [option](Option) element to override that element's style, just as with the [option colour](Option-Colour).
 
 Note that the option colour and option style count independently. This means that if the two lists have different lengths they will cycle around their own lengths, leading to different combinations. This is shown in the example below.
 

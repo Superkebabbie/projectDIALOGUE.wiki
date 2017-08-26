@@ -5,7 +5,7 @@
 - [Text](Text)
 - [Command](Command)
 - [Wrap](Wrap)
-- [Concatentate](Concatentate)
+- [Concatentate](Concatenate)
 - [Pause](Pause)
 - [Instant](Instant)
 #### Attributes
