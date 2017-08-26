@@ -9,7 +9,7 @@ You define a series of options by placing them together, without other elements 
 
 Note that you can also very well have a single option. The dialogue system waits for the player to select an option before doing anything else, so in the case of a single option it can serve as a simple confirmation action, like a notification wanting you to press "ok" before continuing.
 
-The option element is unique in the fact that it has a required attribute: `t`. This attribute defines the text that the player can click. This text appears between square brackets, in the colour and style defined by [`opcol`](Option-Colour) and [`opstyle`](Option-Style) resp.
+The option element is unique in the fact that it has a required attribute: `t`. This attribute defines the text that the player can click. This text appears between square brackets, in the colour and style defined by [`opcol`](Option-Colour) and [`opstyle`](Option-Style) resp. This `t` attribute is not the same as the element [`t`](Text), but was designed to work similarly.
 
 The text in the `t` attribute also supports [formatting codes](https://minecraft.gamepedia.com/Formatting_codes) for small scale formatting. This is the only way to format parts of the texts in the option rather than the whole thing. Note that the brackets will always use the [option colour](Option-Colour) and [style](Option-Style)
 
