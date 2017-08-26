@@ -5,7 +5,7 @@
 ## Description
 Similarly to [`col`](Colour), the `opcol` attribute defines the colour of [options](Option). This colour also applies to the square brackets around each option.
 
-Options' attributes apply to a series of options, so you define a series of colours. Project DIALOGUE used repeating lists to achieve this using commas to separate the differnet colours.
+Options' attributes apply to a series of options, so you define a series of colours. Project DIALOGUE used repeating lists to achieve this using commas to separate the different colours.
 
 Take for example a series of four options. We define the colours as follows: `opcols="red,gold,blue"`. This means the first option will be red, the second gold and the third blue. The fourth is red again, as the list repeats. If there would be a fifth it would be gold, a sixth would be blue a potential seventh would be red again, etc. etc.
 
