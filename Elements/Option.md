@@ -7,13 +7,13 @@ The `option` element is what makes project DIALOGUE not be project MONOLOGUE. It
 
 You define a series of options by placing them together, without other elements in between. All options grouped together this way are shown to the player at the same time. 
 
-Note that you can also very well have a single option. The dialogue system waits for the player to select an option before doing anything else, so in the case of a single option it can serve as a simple confirmation action, like a Windows notification wanting you to press "ok" before continuing.
+Note that you can also very well have a single option. The dialogue system waits for the player to select an option before doing anything else, so in the case of a single option it can serve as a simple confirmation action, like a notification wanting you to press "ok" before continuing.
 
 The option element is unique in the fact that it has a required attribute: `t`. This attribute defines the text that the player can click. This text appears between square brackets, in the colour and style defined by [`opcol`](Option-Colour) and [`opstyle`](Option-Style) resp.
 
 The text in the `t` attribute also supports [formatting codes](https://minecraft.gamepedia.com/Formatting_codes) for small scale formatting. This is the only way to format parts of the texts in the option rather than the whole thing. Note that the brackets will always use the [option colour](Option-Colour) and [style](Option-Style)
 
-Any actions that follow a series of options will occur after any of the options above has been completed. The happen independently of which option was chosen.
+Any actions that follow a series of options will occur after any of the options above has been completed. They happen independently of which option was chosen.
 
 As mentioned before, options draw their colour and style from `opcol` and `opstyle` attributes. However, if you want to override the colour or style for that one option specifically (so no downward scoping), you can use an exclamation point (`!`) at the start of the attribute. Then the attribute will only apply to that option. See below for an example.
 
