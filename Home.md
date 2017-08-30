@@ -2,7 +2,7 @@
 
 This wiki serves as documentation and guide for how to use projectDIALOGUE. For an introduction as to what it is and download links, refer to the [site](https://superkebabbie.github.io/projectDIALOGUE/).
 
-### How to read the wiki
+## How to read the wiki
 As can be seen in the sidebar to the right, the wiki has three categories of pages, two of which correspond to the different parts you can use in your XML-files. The rest is mostly guides, the homepage and other helpful stuff we decided to write down.
 
 **Elements** and **Attributes** are both XML terms and will be used freely throughout this wiki, so we'll quickly define what they are here. Nonetheless it is assumed for this script that you have an understanding of XML. Don't worry, there are plenty of good guides online and once you understand the structure you understand project DIALOGUE.
