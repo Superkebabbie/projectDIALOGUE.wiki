@@ -138,7 +138,7 @@ If you are happy with how the blocks came out, save the world and go into game!
 #### Regarding command block placement
 In theory, you are free to move the blocks that project DIALOGUE generates around, as long as you dont separate chains: **don't separate command blocks that are grouped together**. However, you must keep in mind that all command blocks must be in loaded chunks to function. For the dialogues themselves this means you could place them in the chunks where the dialogue should be used, or in spawn. For the *base*, which is required for all dialogues, it is probably best if you put in the always loaded spawn chunks. Better yet, we recommend you just put everything in the spawn chunks. One of project DIALOGUE's major design pillars was minimal computational cost as to minimize lag, and as a result most of the blocks are not active until the relevant DIALOGUE becomes active.
 
-![mcedit]((https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/mcedit.png))
+![mcedit](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/mcedit.png)
 
 ## Activating the dialogue in-game
 In-game you can admire the command blocks produced, but you'll probably notice the severe lack of anything happening, or any buttons or levers to start the dialogues.
@@ -155,4 +155,4 @@ If you know the number of the dialogue you want to activate, you need only use a
 
 In this command, replace `N` with the number you wish to activate. After a dialogue has completed dNum is automatically set back to 0. You can use this to check whether a dialogue is still active. Note that if all players leave the game before an active dialogue is completed, the dialogue may never complete. The tracker also emits a smoke effect if a dialogue is currently active.
 
-![smoke]((https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/smoke.png))
+![smoke](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/smoke.png)
