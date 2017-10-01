@@ -65,7 +65,7 @@ The first option, where the player confronts the talking pig with its talking, c
 
 The options look like this in-game:
 
-![text](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/bacon1.png)
+![bacon1](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/bacon1.png)
 
 It's a start, but as you can see the clickable options are hard to distinguish from the text. To coutner this, we should add some formatting:
 
@@ -87,4 +87,72 @@ It's a start, but as you can see the clickable options are hard to distinguish f
 </collection>
 ```
 
-(https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/bacon2.png)
+![bacon2](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/bacon2.png)
+
+We've used the [namecol](Name-Colour) attribute to give the name prefix of the texts a nice representative pink colour, and the [opcol](Option-Colour) attribute to make the options different shades of yellow. Now they can be easily distinguished! Note that how the option colour defines a list of consecutive colour for each option, for more on how that works see [its page](Option-Colour).
+
+Attributes give the option to make texts, names and options all colours minecraft supports, make them bold, italic, underlined and/or strikethrough or even obfuscated. The relevant attributes and how to use them can be found on their respective pages as well. It is even possible to change the colour and style within a line using formatting codes or the [`<concat>`](Concatenate) element.
+
+There are many options in project DIALOGUE, and I can't go into them all here without undermining the idea of a 'basic' tutorial. I would recommend going through the wiki and keep an eye on any video tutorials we may make. And, if you can not find what you want, we are always excited to listen to feedback, either on the issue tracker (for when something is broken) or the forum (when you have a good idea).
+
+#### Scoping
+One important thing to note on attributes is that the apply to everything contained in its element. This means that if you have an option in which you define `col="green"`, every piece of text in that option will be green, but not in any sibling options. Everything below the attribute has that property, but outside that element it does not apply:
+
+```
+<dialogue col="gold">
+    <t>I am gold!</t>
+    <option t="option 1" col="green">
+        <t>I am green!</t>
+        <option t="nested option 1">
+            <t>Still green!<t>
+        </option>
+        <option t="nested option 2" col="blue">
+            <t>I am blue</t>
+            <t col="red">I am red!</t>
+        </option>
+    </option>
+    <option t="option 2">
+        <t>I am still gold!</t>
+    </option>
+</dialogue>
+```
+
+## Using MCEdit to get your dialogue in your world
+Provided that you have an XML file with your dialogue, you of course now want it in your world so players may interact with it. Project DIALOGUE is at its core a script that can be ran in MCEdit to do exactly that.
+
+We are aware there are multiple releases of MCEdit going around nowadays, but project DIALOGUE was developed and tested using [MCEdit Unified](https://www.mcedit-unified.net/). We do not guarantee success with using project DIALOGUE on other releases and will not go into issues resulting from the use of such release.
+
+In MCEdit, select an area with the selection tool and go to the Filter tool. Select Project DIALOGUE in the filter list. You will be presented with three checkboxes:
+- **Generate base (do once per world!)**: if this checkbox is marked, the filter will spawn some command blocks and an ender crystal that together keep track of all the variables needed for the project to run. We call this cluster of blocks the *base*. It will also spawn a small tower of blocks that intiate the necessary scoreboard objectives (and do some other one time things). This tower removes itself after running once, so you will not see this in-game. These block disappear, that is normal. As the hint suggests, you need to run this once, an **no more**.
+- **Compact mode**: if this box is checked, project DIALOGUE will use the minimal amount of space to place the command blocks. If not marked, all command blocks are placed so that each command block remains accessible, so you can look at their contents without having to break other blocks. If you are troubleshooting or customizing we recommend unchecking this box, otherwise just leave it checked.
+- **Old minecraft world (if world is pre 1.11)**: this checkbox enables compatibility with minecraft worlds of 1.10 and earlier. In version 1.11 entity names were redone, and this box ensures the right name is used. If you are using a world from a 1.9 or 1.10 world, check this box, otherwise uncheck it.
+
+If you've properly configured these settings you can now press the filter button, and MCEdit will ask for an XML file. Select your file, and the filter runs!
+
+You might get an assortment of errors because of mistakes in the XML or misused element/attributes. [This page](Errors) should help you figuring out what these errors mean.
+
+Project DIALOGUE will attempt to place all its command blocks within the selected area, but if not enough space is available it will give a warning and proceed along the Z-axis.
+
+If you are happy with how the blocks came out, save the world and go into game!
+
+#### Regarding command block placement
+In theory, you are free to move the blocks that project DIALOGUE generates around, as long as you dont separate chains: **don't separate command blocks that are grouped together**. However, you must keep in mind that all command blocks must be in loaded chunks to function. For the dialogues themselves this means you could place them in the chunks where the dialogue should be used, or in spawn. For the *base*, which is required for all dialogues, it is probably best if you put in the always loaded spawn chunks. Better yet, we recommend you just put everything in the spawn chunks. One of project DIALOGUE's major design pillars was minimal computational cost as to minimize lag, and as a result most of the blocks are not active until the relevant DIALOGUE becomes active.
+
+![mcedit]((https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/mcedit.png))
+
+## Activating the dialogue in-game
+In-game you can admire the command blocks produced, but you'll probably notice the severe lack of anything happening, or any buttons or levers to start the dialogues.
+
+The tracker, the ender crystal floating in the base, holds all the variables used to keep track of dialogue progress, including which one is currently active. To activate a dialogue, all you need to do is set that variable to the relevant number.
+
+You probably haven't seen any numbers just yet, but project DIALOGUE numbers each dialogue, the first one getting the number 1 and each consecutive one getting one number higher. You can customize these numbers using the [number](Number) attribute, but it is not recommended you use that unless you know what you're doing.
+
+If you know the number of the dialogue you want to activate, you need only use any method of altering the trackers score for the dummy objective `dNum`. To make this easy, the tracker has a [tag](https://minecraft.gamepedia.com/Scoreboard#Tags) `tracker`, so you can select it using `@e[tag=tracker]`. Thus, the basic method of activating a dialogue is the command:
+
+```
+/scoreboard players set @e[tag=tracker] dNum N
+```
+
+In this command, replace `N` with the number you wish to activate. After a dialogue has completed dNum is automatically set back to 0. You can use this to check whether a dialogue is still active. Note that if all players leave the game before an active dialogue is completed, the dialogue may never complete. The tracker also emits a smoke effect if a dialogue is currently active.
+
+![smoke]((https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/smoke.png))
