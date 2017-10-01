@@ -95,7 +95,7 @@ Attributes give the option to make texts, names and options all colours minecraf
 
 There are many options in project DIALOGUE, and I can't go into them all here without undermining the idea of a 'basic' tutorial. I would recommend going through the wiki and keep an eye on any video tutorials we may make. And, if you can not find what you want, we are always excited to listen to feedback, either on the issue tracker (for when something is broken) or the forum (when you have a good idea).
 
-#### Scoping
+### Scoping
 One important thing to note on attributes is that the apply to everything contained in its element. This means that if you have an option in which you define `col="green"`, every piece of text in that option will be green, but not in any sibling options. Everything below the attribute has that property, but outside that element it does not apply:
 
 ```
@@ -135,7 +135,7 @@ Project DIALOGUE will attempt to place all its command blocks within the selecte
 
 If you are happy with how the blocks came out, save the world and go into game!
 
-#### Regarding command block placement
+### Regarding command block placement
 In theory, you are free to move the blocks that project DIALOGUE generates around, as long as you dont separate chains: **don't separate command blocks that are grouped together**. However, you must keep in mind that all command blocks must be in loaded chunks to function. For the dialogues themselves this means you could place them in the chunks where the dialogue should be used, or in spawn. For the *base*, which is required for all dialogues, it is probably best if you put in the always loaded spawn chunks. Better yet, we recommend you just put everything in the spawn chunks. One of project DIALOGUE's major design pillars was minimal computational cost as to minimize lag, and as a result most of the blocks are not active until the relevant DIALOGUE becomes active.
 
 ![mcedit](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/mcedit.png)
