@@ -66,3 +66,25 @@ The first option, where the player confronts the talking pig with its talking, c
 The options look like this in-game:
 
 ![text](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/bacon1.png)
+
+It's a start, but as you can see the clickable options are hard to distinguish from the text. To coutner this, we should add some formatting:
+
+```
+<collection>
+    <dialogue name="Bacon the Talking Pig" delay="60" namecol="light_purple" opcol="gold,yellow">
+        <t>I really wish I had some carrots right now...</t>
+        <t>Oh shit a human!</t>
+        <t>Ehh... Oink?</t>
+        <option t="I heard that!">
+            <t>I've been made!</t>
+            <t>Initiate self-destruct protocol!</t>
+            <command>/kill @e[type=pig]</command>
+        </option>
+        <option t="What?!">
+            <t>Oink.</t>
+        </option>
+    </dialogue>
+</collection>
+```
+
+(https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/bacon2.png)
