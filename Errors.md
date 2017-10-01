@@ -35,3 +35,8 @@ This is an XML syntax error that occurs when an element is not closed at all, an
 This error occurs when an attribute or tag was not properly written. _l_ will tell you the line where it went wrong. 
 
 Note that an opening tag always looks like this: `<tag att1="val1" att2="val2">`. Spaces are allowed around the equals signs, and anywhere you a space you can use multiple, but no space is allowed between the opening angled bracket and the tag, at least one space needs to go between the tag and the first attribute and between attributes. Quotations marks are mandatory around the values of attributes.
+
+## Other known issues
+
+### Using selectors in an option doesn't work
+Using a selector (@p/@r/@a etc.) in a selector produces just the plain text rather than evaluating in-game to some entity. This was built-in as Minecraft currently has a predefined clickEvent on selectors, namely `/msg entity`. This clickEvent can not be overwritten, and thus would result in a part of the option not being clickable, at least not with the desired result. This issue is [known with Mojang](https://bugs.mojang.com/browse/MC-55493?page=com.atlassian.jira.plugin.system.issuetabpanels%3Aall-tabpanel), and if/when it is resolved there selectors in options will be enabled in Project Dialogue.

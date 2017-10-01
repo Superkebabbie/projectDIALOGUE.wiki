@@ -3,7 +3,7 @@
 | `sep` |
 
 ## Description
-An unique attribute to the [`concat`](Concatenate) element, the separator defines a string of text to be inserted between all concatenated text elements.
+An unique attribute to the [`concat`](Concatenate) element, the separator defines a string of text to be inserted between all concatenated text elements. It defaults to an empty string, so nothing is added in between.
 
 
 ## Accepted in
