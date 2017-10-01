@@ -65,4 +65,4 @@ The first option, where the player confronts the talking pig with its talking, c
 
 The options look like this in-game:
 
-![text][bacon1.png]
+![text][res/bacon1.png]
