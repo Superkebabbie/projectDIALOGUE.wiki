@@ -73,3 +73,6 @@ As mentioned before, options draw their colour and style from `opcol` and `opsty
         </option>
         <t>I always happen after any of the four options was finished.</t>
 	</dialogue>
+
+## Known Issues
+If you want to use a selector (i.e. the player saying "I am @p") in an option, the selector will not have the right clickEvent, instead starting a whisper to the mentioned player. This is hardcoded into Minecraft, but Mojang has acknowledged [the issue](https://bugs.mojang.com/browse/MC-55493). If this gets fixed project DIALOGUE will be updated accordingly, but until then the feature has been disabled.
