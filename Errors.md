@@ -4,11 +4,6 @@ Project DIALOGUE has a few errors built-in that MCEdit will show if something we
 
 ## project DIALOGUE errors
 
-### Could not find support files! Make sure the projectDIALOGUE folder is in the 'stock-filters' folder of MCEdit!
-This error occurs if the system could not find the files that are in the projectDIALOGUE folder of the downloadable zip. To fix this, make sure that `projectDIALOGUE.py` and the `projectDIALOGUE` folder are both in MCEdit's `stock-filters` folder, and that the `projectDIALOGUE` folder contains `__init__.py`, `ElementPath.py` and `ElementTree.py`.
-
-This error might also occur in the form of `failed to import ElementTree` or `no module called ElementTree`. The fix is the same.
-
 ### Missing required attribute 't' in option at line _n_
 As explained in the [option](Option) page, the option element requires a `t` attribute to define the clickable text. If this attribute is missing, you'll get this error. Add it (and check that you didn't make a typo or forgot the quotation marks around the text), and everything should be fine.
 
@@ -17,7 +12,7 @@ This error occurs when an element has a child that is now allowed there. _x_ wil
 
 Make sure to use the pages on this wiki to check which children are allowed where!
 
-### Warning: encountered unknown formatting code _c_ in 't' at line _n_
+### Encountered unknown formatting code _c_ in 't' at line _n_
 This error occurs when you've used Minecraft's formatting codes - as explained [here](Text) - but the character following the section sign was not supported. All characters that are supported by Minecraft are supported by project DIALOGUE, and you can find all of them [here](https://minecraft.gamepedia.com/Formatting_codes). Make sure you use one of them.
 
 ## eTree errors
