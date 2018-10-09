@@ -145,7 +145,7 @@ In theory, you are free to move the blocks that project DIALOGUE generates aroun
 ## [MC 1.13 and newer/using Project DIALOGUE 1.3] Using the app to get your dialogue in your world
 Version 1.13 (and newer) of Project DIALOGUE use datapacks to run all its computations. All you have to do is provide your created XML file to the app, tell it where to put its output and press "GO!". It will produce a folder named `PD`, which should go in the `datapacks` folder of your world, just like you would install any other datapack. It does not matter whether you set the app to output directly to that folder or whether you move it there later.
 
-![app](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/app.jpg)
+![app](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/app.png)
 
 
 ## Activating the dialogue in-game
