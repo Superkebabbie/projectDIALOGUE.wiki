@@ -117,8 +117,9 @@ One important thing to note on attributes is that the apply to everything contai
 </dialogue>
 ```
 
-## Using MCEdit to get your dialogue in your world
-Provided that you have an XML file with your dialogue, you of course now want it in your world so players may interact with it. Project DIALOGUE is at its core a script that can be ran in MCEdit to do exactly that.
+
+## [MC 1.12 and older/using Project DIALOGUE 1.2] Using MCEdit to get your dialogue in your world
+Provided that you have an XML file with your dialogue, you of course now want it in your world so players may interact with it. In older worlds that do not have datapacks Project DIALOGUE can be inserted as command blocks into a world, and you can use MCEdit to do exactly that.
 
 We are aware there are multiple releases of MCEdit going around nowadays, but project DIALOGUE was developed and tested using [MCEdit Unified](https://www.mcedit-unified.net/). We do not guarantee success with using project DIALOGUE on other releases and will not go into issues resulting from the use of such release.
 
@@ -139,6 +140,13 @@ If you are happy with how the blocks came out, save the world and go into game!
 In theory, you are free to move the blocks that project DIALOGUE generates around, as long as you dont separate chains: **don't separate command blocks that are grouped together**. However, you must keep in mind that all command blocks must be in loaded chunks to function. For the dialogues themselves this means you could place them in the chunks where the dialogue should be used, or in spawn. For the *base*, which is required for all dialogues, it is probably best if you put in the always loaded spawn chunks. Better yet, we recommend you just put everything in the spawn chunks. One of project DIALOGUE's major design pillars was minimal computational cost as to minimize lag, and as a result most of the blocks are not active until the relevant DIALOGUE becomes active.
 
 ![mcedit](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/mcedit.png)
+
+
+## [MC 1.13 and newer/using Project DIALOGUE 1.3] Using the app to get your dialogue in your world
+Version 1.13 (and newer) of Project DIALOGUE use datapacks to run all its computations. All you have to do is provide your created XML file to the app, tell it where to put its output and press "GO!". It will produce a folder named `PD`, which should go in the `datapacks` folder of your world, just like you would install any other datapack. It does not matter whether you set the app to output directly to that folder or whether you move it there later.
+
+![app](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/app.jpg)
+
 
 ## Activating the dialogue in-game
 In-game you can admire the command blocks produced, but you'll probably notice the severe lack of anything happening, or any buttons or levers to start the dialogues.
