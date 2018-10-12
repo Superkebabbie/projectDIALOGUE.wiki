@@ -67,7 +67,7 @@ The options look like this in-game:
 
 ![bacon1](https://raw.githubusercontent.com/wiki/Superkebabbie/projectDIALOGUE/res/bacon1.png)
 
-It's a start, but as you can see the clickable options are hard to distinguish from the text. To coutner this, we should add some formatting:
+It's a start, but as you can see the clickable options are hard to distinguish from the text. To counter this, we should add some formatting:
 
 ```
 <collection>
